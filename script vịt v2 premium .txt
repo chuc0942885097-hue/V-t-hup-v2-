@@ -1,0 +1,11 @@
+-- Vịt V2 Short Multi Hub - All Premium Hot 2026 (no key)
+-- Script gom hub Blox Fruits, Grow, Bran, 99 Đêm, PvP, PvB
+-- Paste vào Delta X để chạy thẳng
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/realredz/BloxFruits/main/Source.lua"))() -- Redz Blox Fruits premium OP
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua"))() -- Speed Hub X (PvP, PvB, Blox alt)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/depthso/Grow-a-Garden/main/autofarm.lua"))() -- Depthso Grow Autofarm
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/d8824b23a4d9f2e0d62b4e69397d206b.lua"))() -- Lumin Bran Steal OP
+loadstring(game:HttpGet("https://raw.githubusercontent.com/caomod2077/Script/main/FoxnameHub.lua"))() -- Foxname 99 Đêm
+
+print("Vịt V2 Short Multi Hub loaded! Farm max nha 🦆")
