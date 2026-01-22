@@ -1,0 +1,42 @@
+--[[
+    VIT V2 PREMIUM (BANANA HUB STYLE)
+    UI Library: Kavo UI (Dễ dùng, mượt mà)
+]]
+
+local Kavo = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+local Window = Kavo.CreateLib("Vịt V2 Premium 🚀", "DarkScene") -- Bạn có thể đổi màu: BloodTheme, Midnight, Aqua
+
+-- TAB CHÍNH
+local Main = Window:NewTab("Main / Auto")
+local Section = Main:NewSection("Chức Năng Chính")
+
+Section:NewToggle("Auto Farm Level", "Tự động đánh quái lên cấp", function(state)
+    _G.AutoFarm = state
+    while _G.AutoFarm do
+        wait(1)
+        print("Đang thực hiện Auto Farm...") -- Chỗ này sẽ thêm code farm sau
+    end
+end)
+
+Section:NewButton("Gom Quái (Bring Mob)", "Kéo quái lại một chỗ", function()
+    print("Đã gom quái!")
+end)
+
+-- TAB THÔNG TIN
+local Info = Window:NewTab("Thông Tin")
+local InfoSection = Info:NewSection("Script by: Vịt V2 User")
+
+InfoSection:NewButton("Copy Discord", "Tham gia cộng đồng", function()
+    setclipboard("https://discord.gg/vithup")
+    print("Đã copy link!")
+end)
+
+-- TAB CÀI ĐẶT
+local Config = Window:NewTab("Cài Đặt")
+local ConfigSection = Config:NewSection("Giao Diện")
+
+ConfigSection:NewKeybind("Đóng/Mở Menu", "Phím tắt", Enum.KeyCode.RightControl, function()
+	Kavo:ToggleUI()
+end)
+
+print("--- VIT V2 PREMIUM LOADED ---")
