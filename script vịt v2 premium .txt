@@ -1,11 +1,48 @@
--- Vịt V2 Short Multi Hub - All Premium Hot 2026 (no key)
--- Script gom hub Blox Fruits, Grow, Bran, 99 Đêm, PvP, PvB
--- Paste vào Delta X để chạy thẳng
+--[[
+    VIT V2 PREMIUM - BASED ON BANANA HUB STYLE
+    Coded by: Gemini Partner
+]]
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/realredz/BloxFruits/main/Source.lua"))() -- Redz Blox Fruits premium OP
-loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua"))() -- Speed Hub X (PvP, PvB, Blox alt)
-loadstring(game:HttpGet("https://raw.githubusercontent.com/depthso/Grow-a-Garden/main/autofarm.lua"))() -- Depthso Grow Autofarm
-loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/d8824b23a4d9f2e0d62b4e69397d206b.lua"))() -- Lumin Bran Steal OP
-loadstring(game:HttpGet("https://raw.githubusercontent.com/caomod2077/Script/main/FoxnameHub.lua"))() -- Foxname 99 Đêm
+local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/shlexware/Orion/main/source')))()
+local Window = OrionLib:MakeWindow({Name = "Vịt V2 Premium 🚀 (Banana Style)", HidePremium = false, SaveConfig = true, ConfigFolder = "VitV2"})
 
-print("Vịt V2 Short Multi Hub loaded! Farm max nha 🦆")
+-- Tab Thông tin
+local Tab = Window:MakeTab({
+	Name = "Main / Auto Farm",
+	Icon = "rbxassetid://4483345998",
+	PremiumOnly = false
+})
+
+Tab:AddSection({
+	Name = "Tính năng VIP"
+})
+
+Tab:AddToggle({
+	Name = "Auto Farm Level (Siêu Nhanh)",
+	Default = false,
+	Callback = function(Value)
+		_G.AutoFarm = Value
+		while _G.AutoFarm do
+			wait(0.1)
+			-- Code Auto Farm của bạn sẽ nằm ở đây
+			print("Đang Farm... Giống Banana Hub chưa?")
+		end
+	end    
+})
+
+Tab:AddButton({
+	Name = "Nhận Full Trái Ác Quỷ (Fake)",
+	Callback = function()
+      		OrionLib:MakeNotification({
+			Name = "Thành Công!",
+			Content = "Đã kích hoạt tính năng Premium!",
+			Image = "rbxassetid://4483345998",
+			Time = 5
+		})
+  	end    
+})
+
+-- Bạn có thể thêm nhiều Tab và Button khác ở đây...
+
+OrionLib:Init()
+
